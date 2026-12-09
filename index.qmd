@@ -1,3 +1,75 @@
 ---
-title: "Welcome!"
+title: "GALAXY-2"
+subtitle: "Galaktose – et stabilt brændstof til musklerne?"
+lang: da
+toc: true
+toc-title: "På denne side"
+toc-depth: 2
 ---
+
+![](steno-region-midt.jpg){width=100% fig-alt="Steno Diabetes Center Aarhus og Region Midtjylland"}
+## Om projektet
+
+I GALAXY-2 undersøger vi, hvordan kroppen optager og omsætter sukkerstoffet galaktose efter træning. Vi har særligt fokus på musklerne og på personer med type 1-diabetes.
+
+Målet er at skabe viden, som kan hjælpe os med at vurdere, om galaktose kan bruges til at genopbygge musklernes energidepoter og samtidig holde blodsukkeret stabilt. Vi kombinerer et klinisk forsøg med undersøgelser af muskelceller i laboratoriet.
+
+## Baggrund
+
+Når vi træner, bruger musklerne energi fra deres sukkerlager, som kaldes glykogen. Efter træning skal lageret fyldes op igen. For personer med type 1-diabetes kan det være en udfordring at få nok kulhydrat og samtidig holde blodsukkeret stabilt.
+
+Galaktose er en del af mælkesukkeret laktose og giver normalt en mindre stigning i blodsukkeret end glukose. Derfor er vi interesserede i at undersøge, hvordan kroppen kan bruge galaktose efter træning.
+
+I tidligere forsøg har vi vist, at træning og insulin øger musklernes optagelse af galaktose, når det gives direkte i blodet. Nu undersøger vi, hvad der sker, når galaktose indtages som en drik. Det svarer bedre til den måde, galaktose vil kunne indtages efter træning i hverdagen. Samtidig tager forsøget højde for, at galaktose ved almindeligt indtag optages gennem tarmen og først passerer gennem leveren.
+
+## Formål
+
+Vi vil undersøge, om muskler, der har trænet, optager mere galaktose efter indtagelse end muskler, der har været i hvile. Vi sammenligner personer med og uden type 1-diabetes for at belyse, hvordan forskelle i kroppens egen insulinproduktion hænger sammen med optagelsen af galaktose.
+
+Vi undersøger desuden, om tilsætning af glukose ændrer, hvor meget galaktose der optages i musklerne og andre organer.
+
+Vi undersøger også, hvordan galaktose kommer ind i muskelcellerne, og hvilke processer der hjælper cellerne med at omsætte det. Resultaterne skal danne grundlag for senere undersøgelser af galaktoses mulige betydning for restitution og stabilt blodsukker efter træning.
+
+## Sådan undersøger vi det
+
+### Det kliniske forsøg
+
+Otte personer med type 1-diabetes og otte personer uden diabetes deltager på to forsøgsdage. På begge dage træner deltagerne det ene ben i 30 minutter, mens det andet ben hviler. Derefter drikker de enten galaktose alene eller galaktose sammen med glukose. Alle prøver begge drikke, og rækkefølgen afgøres ved lodtrækning.
+
+![](projektoversigt.jpg){width=100% fig-alt="Oversigt over forsøget"}
+
+Med en PET-skanning og et radioaktivt mærket sporstof undersøger vi optagelsen i muskler og andre organer. Sporstoffet hedder FDGal og ligner galaktose. Skanningen giver os mulighed for at sammenligne det trænede ben med det ben, der har været i hvile. Vi tager også blodprøver for at måle galaktose og blodsukker.
+
+### Celleforsøg i laboratoriet
+
+I laboratoriet undersøger vi muskelceller for at forstå, hvordan galaktose transporteres ind i cellerne og bliver der. Vi ser blandt andet på betydningen af insulin, og om glukose og galaktose konkurrerer om optagelsen. Celleforsøgene hjælper os med at forklare de mekanismer, som ligger bag resultaterne hos deltagerne.
+
+## Hvem står bag
+
+Projektet udføres ved Steno Diabetes Center Aarhus, Aarhus Universitetshospital og Aarhus Universitet i samarbejde med Nuklearmedicin og PET.
+
+Projektleder er Esben Søndergaard.
+
+Projektet gennemføres af ph.d.-studerende Ole Fuglsang-Jensen og postdoc Thien Vinh Luong.
+
+Forskergruppen omfatter desuden Lars Christian Gormsen, Rakel Johansen og Mikkel Vendelbo samt Gareth Wallis fra University of Birmingham og Simon Bøge Riis fra Arla Foods Ingredients.
+
+## Støtte til projektet
+
+Projektet modtager økonomisk støtte fra **Mejeribrugets ForskningsFond (Danish Dairy Research Foundation, DDRF)** under titlen *Galaktose – brændstof uden udsving*. Vi takker fonden for støtten til forskningen.
+
+Læs mere om [Mejeribrugets ForskningsFond](https://mejeri.dk/forskning-og-uddannelse/forskning/).
+
+## Tidsplan
+
+Det DDRF-støttede projekt starter i **2027**. Vi forventer at offentliggøre resultaterne **i midten af 2028**.
+
+## Resultater og publikationer
+
+Projektets resultater, rapporter og links til videnskabelige artikler bliver samlet her på [GALAXY-2-hjemmesiden](https://steno-aarhus.github.io/galaxy2/). Afsnittet opdateres, efterhånden som resultaterne bliver tilgængelige.
+
+Resultaterne stilles gratis til rådighed for alle interesserede, herunder alle virksomheder i den relevante sektor eller delsektor. Der vil være fri og gratis adgang til projektets resultater via denne hjemmeside.
+
+## Kontakt
+
+Har du spørgsmål om projektet, er du velkommen til at kontakte **Ole Fuglsang-Jensen** på [OLEFUG@clin.au.dk](mailto:OLEFUG@clin.au.dk).
