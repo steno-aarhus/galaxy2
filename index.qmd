@@ -10,7 +10,7 @@ toc-depth: 2
 
 ## Om projektet
 
-I GALAXY-2 undersøger vi, hvordan kroppen optager og omsætter sukkerstoffet galaktose efter træning. Vi har særligt fokus på musklerne og på personer med type 1-diabetes.
+I GALAXY-2 undersøger vi, hvordan kroppen optager sukkerstoffet galaktose efter træning. Vi har særligt fokus på musklerne og på personer med type 1-diabetes.
 
 Målet er at skabe viden, som kan hjælpe os med at vurdere, om galaktose kan bruges til at genopbygge musklernes energidepoter og samtidig holde blodsukkeret stabilt. Vi kombinerer et klinisk forsøg med undersøgelser af muskelceller i laboratoriet.
 
@@ -28,7 +28,7 @@ Vi vil undersøge, om muskler, der har trænet, optager mere galaktose efter ind
 
 Vi undersøger desuden, om tilsætning af glukose ændrer, hvor meget galaktose der optages i musklerne og andre organer.
 
-Vi undersøger også, hvordan galaktose kommer ind i muskelcellerne, og hvilke processer der hjælper cellerne med at omsætte det. Resultaterne skal danne grundlag for senere undersøgelser af galaktoses mulige betydning for restitution og stabilt blodsukker efter træning.
+Resultaterne skal udvide vores forståelse af, hvordan kroppen optager galaktose, og danne grundlag for videre undersøgelser. Det gælder blandt andet galaktoses potentiale som et stabilt brændstof til musklerne og mulige betydning for musklernes restitution efter træning.
 
 ## Sådan undersøger vi det
 
