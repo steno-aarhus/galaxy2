@@ -1,6 +1,6 @@
 ---
 title: "GALAXY-2"
-subtitle: "Galaktose – et stabilt brændstof til musklerne?"
+subtitle: "Galaktose – brændstof uden udsving"
 lang: da
 toc: true
 toc-title: "På denne side"
@@ -57,19 +57,19 @@ Forskergruppen omfatter desuden Lars Christian Gormsen, Rakel Johansen og Mikkel
 
 ## Støtte til projektet
 
-Projektet modtager økonomisk støtte fra **Mejeribrugets ForskningsFond (Danish Dairy Research Foundation, DDRF)** under titlen *Galaktose – brændstof uden udsving*. Vi takker fonden for støtten til forskningen.
+Projektet modtager økonomisk støtte fra **Mejeribrugets ForskningsFond (Danish Dairy Research Foundation, DDRF)**, **Mælkeafgiftsfonden**, **Danish Diabetes and Endocrine Academy (DDEA)**, **Arla Foods** og **Danmarks Frie Forskningsfond (Independent Research Fund Denmark)**. 
 
-Læs mere om [Mejeribrugets ForskningsFond](https://mejeri.dk/forskning-og-uddannelse/forskning/).
+Vi takker alle bevillingsgivere for deres støtte til forskningen.
+
+Læs mere om [Mejeribrugets ForskningsFond](https://mejeri.dk/forskning-og-uddannelse/forskning/) og [Mælkeafgiftsfonden](https://maelkeafgiftsfonden.dk/).
 
 ## Tidsplan
 
-Det DDRF-støttede projekt starter i **2027**. Vi forventer at offentliggøre resultaterne **i midten af 2028**.
+Det støttede projekt starter den **[Januar 2027]**. Vi forventer at offentliggøre resultaterne **i midten af 2028**.
 
 ## Resultater og publikationer
 
-Projektets resultater, rapporter og links til videnskabelige artikler bliver samlet her på [GALAXY-2-hjemmesiden](https://steno-aarhus.github.io/galaxy2/). Afsnittet opdateres, efterhånden som resultaterne bliver tilgængelige.
-
-Resultaterne stilles gratis til rådighed for alle interesserede, herunder alle virksomheder i den relevante sektor eller delsektor. Der vil være fri og gratis adgang til projektets resultater via denne hjemmeside.
+Her på siden samler vi løbende projektets resultater, rapporter og links til videnskabelige publikationer, efterhånden som de bliver tilgængelige. Resultaterne offentliggøres samtidig for alle interesserede og vil være frit og gratis tilgængelige her i mindst fem år efter offentliggørelsen. Det gælder også for alle virksomheder i den relevante sektor eller delsektor.
 
 ## Kontakt
 
